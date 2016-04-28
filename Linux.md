@@ -1,4 +1,4 @@
-Per @kinow:
+Per @kinow, running py3:
 
 #Testing in Linux
 
